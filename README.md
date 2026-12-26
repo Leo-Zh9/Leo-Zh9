@@ -1,13 +1,14 @@
-# Leo Zhang
+# leo zhang
 
-I'm a Systems Design Engineering student @ Waterloo, SWE intern @ Planyear, and I like hacking on devtools and ML systems.
+i'm a systems design engineering student at waterloo, exploring and hacking on whatever interests me.
 
-**Currently working on:**
+**currently working on:**
 
-- [Compair](https://github.com/Leo-Zh9/compair): Git diff for CAD files, free and open source.
-- [Quantization Benchmark](https://github.com/Leo-Zh9/quantization-benchmark): measuring what different LLM quantizations cost in accuracy, VRAM and tokens/sec.
+- [compair](https://github.com/Leo-Zh9/compair): an open-source visual diff tool for 3d files
+- [quantization benchmark](https://github.com/Leo-Zh9/quantization-benchmark): measuring how llm quantization affects accuracy, inference speed and memory usage
+- [stutter](https://github.com/Leo-Zh9/stutter): a fault injection proxy for finding consistency bugs by replaying service traffic
 
-Portfolio Website → [leo-zhang.com](https://leo-zhang.com)  
-GitHub → [github.com/Leo-Zh9](https://github.com/Leo-Zh9)  
-LinkedIn → [linkedin.com/in/leozhang99](https://linkedin.com/in/leozhang99)  
-Twitter → [x.com/leozhangzyx](https://x.com/leozhangzyx)
+portfolio → [leo-zhang.com](https://leo-zhang.com)  
+github → [github.com/Leo-Zh9](https://github.com/Leo-Zh9)  
+linkedin → [linkedin.com/in/leozhang99](https://linkedin.com/in/leozhang99)  
+twitter → [x.com/leozhangzyx](https://x.com/leozhangzyx)
