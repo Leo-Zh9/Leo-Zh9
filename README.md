@@ -1,5 +1,3 @@
-# leo zhang
-
 i'm a systems design engineering student at waterloo, exploring and hacking on whatever interests me.
 
 **currently working on:**
