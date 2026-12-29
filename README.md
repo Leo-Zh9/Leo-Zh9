@@ -1,8 +1,9 @@
 i'm a systems design engineering student at waterloo, exploring and hacking on whatever interests me.
 
-**currently working on:**
+**selected projects:**
 
 - [compair](https://github.com/Leo-Zh9/compair): an open-source visual diff tool for 3d files
-- [quantization benchmark](https://github.com/Leo-Zh9/quantization-benchmark): measuring how llm quantization affects accuracy, inference speed and memory usage
-- [stutter](https://github.com/Leo-Zh9/stutter): a fault injection proxy for finding consistency bugs by replaying service traffic
+- [llm quantization accuracy & performance benchmark](https://github.com/Leo-Zh9/llm-quantization-benchmark): measuring how llm quantization affects accuracy, inference speed and memory usage
+- [llm agent & api fault-injection engine](https://github.com/Leo-Zh9/llm-agent-api-fault-injection): replaying service and agent traffic to find consistency bugs under network and process failures
+- [insect call classification & temperature prediction](https://github.com/Leo-Zh9/insect-call-classification-temperature-prediction): training acoustic models to identify insect species and estimate air temperature
 
